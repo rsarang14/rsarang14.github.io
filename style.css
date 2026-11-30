@@ -50,7 +50,7 @@ a { color: inherit; }
 .portrait img { border-radius: 10px 10px 0 0; display: block; width: 100%; height: auto; max-height: 76svh; object-fit: cover; object-position: 50% 15%; filter: saturate(.85); }
 .portrait::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: var(--gold); }
 .spec { grid-area: spec; margin: 0; border-top: 1px solid var(--ink); max-width: 62ch; }
-.spec div { display: grid; grid-template-columns: 7.5rem 1fr; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--rule); font-size: .95rem; }
+.spec div { display: grid; grid-template-columns: 9rem 1fr; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--rule); font-size: .95rem; }
 .spec dt { font-weight: 600; }
 .spec dd { margin: 0; color: rgba(16,22,20,.8); }
 
@@ -109,5 +109,5 @@ footer { background: var(--mask); color: rgba(237,239,236,.75); padding: 0 var(-
 /* Optional project media: add <img class="shot" src="x.gif" alt="..."> inside a .row */
 .row .shot { grid-column: 1 / -1; width: 100%; max-width: 640px; height: auto; border-radius: 8px; margin-top: 12px; }
 
-.spec dd .logo-iiitdm { display: block; height: 64px; width: auto; margin: 0 0 8px -4px; mix-blend-mode: multiply; }
+.spec dd .logo-iiitdm { display: block; height: 56px; width: auto; margin: -6px 0 6px -4px; mix-blend-mode: multiply; }
 .row .m .logo-k { width: 72px; height: 72px; margin-bottom: 8px; mix-blend-mode: multiply; filter: grayscale(1) contrast(2.2) brightness(.7); }
