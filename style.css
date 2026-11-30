@@ -60,18 +60,22 @@ a.row:hover, a.row:focus-visible { background: var(--coral); padding-left: 28px;
 .cols p { max-width: 52ch; }
 .skills { opacity: .75; }
 
+.portrait { margin: clamp(28px, 4vw, 48px) 0 0; max-width: 420px; }
+.portrait img { display: block; width: 100%; height: auto; border-bottom: 8px solid var(--blue); }
+
 /* Contact */
 .contact { background: var(--ink); color: var(--paper); }
 .contact h2 { color: var(--coral); }
 .mail {
   display: inline-block; font-weight: 800; letter-spacing: -0.04em; line-height: 1;
-  font-size: clamp(2.2rem, 9.5vw, 9rem); text-decoration: none; overflow-wrap: anywhere;
+  font-size: clamp(1.6rem, 6.2vw, 6rem); text-decoration: none; overflow-wrap: anywhere;
   font-variation-settings: "opsz" 96;
   background: linear-gradient(var(--coral), var(--coral)) 0 100% / 0 6px no-repeat;
   transition: background-size .35s;
 }
 .mail:hover, .mail:focus-visible { background-size: 100% 6px; }
-.links { margin: 32px 0 0; display: flex; gap: 28px; }
+.phone { margin: 28px 0 0; font-size: 1.25rem; }
+.links { margin: 16px 0 0; display: flex; gap: 28px; }
 .links a { text-underline-offset: 5px; }
 footer { background: var(--ink); color: var(--paper); opacity: .95; padding: 0 var(--pad) 32px; font-size: .9rem; }
 
