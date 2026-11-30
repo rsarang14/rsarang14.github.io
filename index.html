@@ -39,15 +39,22 @@
         <li>
           <a class="row" href="https://github.com/Noise-Margin-NM32/NM32_temp" rel="noopener">
             <span class="t">NM32 SoC</span>
-            <span class="d">A RISC-V chip for real-time noise suppression. A custom 3-stage RV32IM core, FFT and IFFT accelerators, DMA and I2S, running the full audio pipeline in Vivado simulation. Team project.</span>
+            <span class="d">A RISC-V chip for real-time noise suppression, built in the 1 TOPS national tape-out cohort (VSI and C-DAC, 22nm TSMC). A custom RV32IM core, FFT and IFFT accelerators, and a zero-copy ping-pong RAM that cuts planned DMA transfers by about 80%. Verified end to end with an 800M-cycle testbench. Team project.</span>
             <span class="m">Verilog, RISC-V, AHB. View on GitHub</span>
           </a>
         </li>
         <li>
           <div class="row">
-            <span class="t">Kineshia Robotics</span>
-            <span class="d">The ROS 2 software for 2R, 3R and 6R arms and Graspman, a walking and manipulating robot. Inverse kinematics, Dynamixel drivers, simulation, and vision-guided pick and place with ArUco markers.</span>
-            <span class="m">ROS 2, Python, kinematics. Private repository</span>
+            <span class="t">Kineshia Robotics, controls internship</span>
+            <span class="d">Prehensile walking and null-space controllers for Graspman, which raised workspace and grasp success by 20%. A prioritized IK solver (SVD and damped least squares) that is 40% faster, under 1 ms, for 1 kHz trajectories. Quintic trajectories and a Dynamixel velocity controller. ROS 2 kinematics for 2R, 3R and 6R arms, plus ArUco pick and place.</span>
+            <span class="m">ROS 2, C++, Python. May to Aug 2026. Private repository</span>
+          </div>
+        </li>
+        <li>
+          <div class="row">
+            <span class="t">Planar 3R manipulator servoing</span>
+            <span class="d">A real-time 3-DoF Cartesian tracker with singularity-robust IK, null-space secondary tasks and velocity-limit scaling for safe large-error moves. Includes a teaching mode and homing routine on Dynamixel hardware.</span>
+            <span class="m">IK, Dynamixel. 2026. Private repository</span>
           </div>
         </li>
         <li>
@@ -55,6 +62,13 @@
             <span class="t">PTT joint controller</span>
             <span class="d">ESP32 firmware that streams joint angles from magnetic encoders into ROS 2 and drives two motors from PWM commands. Motors stop if commands go quiet for 200 ms.</span>
             <span class="m">micro-ROS, C++, ESP32. Local project</span>
+          </div>
+        </li>
+        <li>
+          <div class="row">
+            <span class="t">5-stage RISC-V CPU and SPI master</span>
+            <span class="d">The full RV32I instruction set (38 instructions) in Verilog, with a 5-stage pipeline, forwarding, load-use stalls and branch flushes. Plus a cycle-accurate SPI master for the nRF24L01 and RC522, built on an FPGA for eYRC.</span>
+            <span class="m">Verilog, FPGA. 2026 to 2027. Private repository</span>
           </div>
         </li>
         <li>
@@ -82,10 +96,21 @@
         <figure class="portrait"><img src="photo.jpg" width="720" height="825" alt="Portrait of R Sarang in glasses, a navy blazer and a tie" loading="lazy"></figure>
         </div>
         <div>
-          <p>I'm a student at IIITDM Kancheepuram. My projects run from chip design and design for test to robot kinematics and medical image analysis. I want to work where those meet, in robotics, medical robotics and VLSI.</p>
-          <p class="skills">Verilog, RISC-V, Vivado, Cadence Genus and Modus, ROS 2, micro-ROS, C and C++, Python, PyTorch, MATLAB.</p>
+          <p>I'm a dual-degree student (B.Tech in Electronics and Communication, M.Tech in VLSI Design) at IIITDM Kancheepuram, with a 9.01 CGPA, and I'm also studying data science at IIT Madras online. My projects run from chip design and design for test to robot kinematics and medical image analysis. I want to work where those meet, in robotics, medical robotics and VLSI.</p>
+          <p class="skills">Verilog and SystemVerilog, RISC-V, Vivado, Quartus, Cadence Genus and Modus, ROS 2, Gazebo, URDF, C++, Python, C, STM32, ESP32, Jetson, PyTorch, MATLAB.</p>
         </div>
       </div>
+    </section>
+
+    <section id="recognition" class="recog" aria-labelledby="rec-h">
+      <h2 id="rec-h">Recognition and leadership</h2>
+      <ul class="rows">
+        <li><div class="row"><span class="t">AtomQuest</span><span class="d">First place in a hardware competition.</span><span class="m">2025</span></div></li>
+        <li><div class="row"><span class="t">Caterpillar Autonomy Challenge</span><span class="d">Judges Innovation Award, IIT Madras.</span><span class="m">2026</span></div></li>
+        <li><div class="row"><span class="t">Highest CGPA award</span><span class="d">Ranked first in VLSI at IIITDM Kancheepuram.</span><span class="m">2023-24 and 2024-25</span></div></li>
+        <li><div class="row"><span class="t">MaRS Mars Rover Students</span><span class="d">Student technical manager and co-lead. Led hardware integration for a team of 40 students and presented the system architecture to NASA JPL scientists at IEEE WAMS 2025.</span><span class="m">2025-2026</span></div></li>
+        <li><div class="row"><span class="t">ISWDP certification</span><span class="d">Advanced training in semiconductor process technology and device design.</span><span class="m">2026</span></div></li>
+      </ul>
     </section>
 
     <section id="contact" class="contact" aria-labelledby="contact-h">

@@ -54,6 +54,9 @@ h2 { margin: 0 0 clamp(28px, 4vw, 48px); font-size: 1rem; font-weight: 600; lett
 .row .m { font-size: .95rem; opacity: .75; max-width: 16ch; }
 a.row:hover, a.row:focus-visible { background: var(--coral); padding-left: 28px; }
 
+.recog .t { font-size: clamp(1.3rem, 2.6vw, 1.9rem); }
+.recog .row { padding: 20px 12px; }
+
 /* About */
 .cols { display: grid; grid-template-columns: 1.4fr 1fr; gap: clamp(28px, 6vw, 96px); }
 .big { margin: 0; font-size: clamp(1.6rem, 3.6vw, 2.8rem); line-height: 1.15; font-weight: 600; letter-spacing: -0.015em; font-variation-settings: "opsz" 48; }
