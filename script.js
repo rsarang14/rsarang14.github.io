@@ -32,3 +32,31 @@ addEventListener("pointermove", e => {
 new IntersectionObserver(([e]) => (e.isIntersecting ? start() : stop())).observe(hero);
 
 document.getElementById("year").textContent = new Date().getFullYear();
+
+// Moments carousel: slow auto-advance, paused on hover, focus, hidden tab or by button.
+(() => {
+  const track = document.getElementById("track");
+  if (!track) return;
+  const slides = [...track.children];
+  const pauseBtn = document.getElementById("mom-pause");
+  let i = 0, timer = 0, userPaused = motion.matches ? false : true, hover = false;
+  const go = n => {
+    i = (n + slides.length) % slides.length;
+    track.scrollTo({ left: slides[i].offsetLeft - slides[0].offsetLeft, behavior: motion.matches ? "smooth" : "auto" });
+  };
+  const tick = () => { if (!userPaused && !hover && !document.hidden) go(i + 1); };
+  const sync = () => { pauseBtn.textContent = userPaused ? "Play" : "Pause"; pauseBtn.setAttribute("aria-pressed", String(userPaused)); };
+  document.getElementById("mom-prev").onclick = () => go(i - 1);
+  document.getElementById("mom-next").onclick = () => go(i + 1);
+  pauseBtn.onclick = () => { userPaused = !userPaused; sync(); };
+  track.addEventListener("mouseenter", () => hover = true);
+  track.addEventListener("mouseleave", () => hover = false);
+  track.addEventListener("focusin", () => hover = true);
+  track.addEventListener("focusout", () => hover = false);
+  track.addEventListener("scroll", () => {
+    const x = track.scrollLeft + slides[0].offsetLeft;
+    i = slides.reduce((b, s, k) => Math.abs(s.offsetLeft - x) < Math.abs(slides[b].offsetLeft - x) ? k : b, 0);
+  }, { passive: true });
+  timer = setInterval(tick, 5000);
+  sync();
+})();
