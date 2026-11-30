@@ -108,3 +108,6 @@ footer { background: var(--mask); color: rgba(237,239,236,.75); padding: 0 var(-
 
 /* Optional project media: add <img class="shot" src="x.gif" alt="..."> inside a .row */
 .row .shot { grid-column: 1 / -1; width: 100%; max-width: 640px; height: auto; border-radius: 8px; margin-top: 12px; }
+
+.spec dd .logo-iiitdm { display: block; height: 64px; width: auto; margin: 0 0 8px -4px; mix-blend-mode: multiply; }
+.row .m .logo-k { width: 72px; height: 72px; margin-bottom: 8px; mix-blend-mode: multiply; filter: grayscale(1) contrast(2.2) brightness(.7); }
