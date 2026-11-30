@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>R Sarang — Robotics, medical robotics and VLSI</title>
   <meta name="description" content="R Sarang works on robotics, medical robotics and VLSI design and testing.">
-  <meta name="theme-color" content="#2338F5">
+  <meta name="theme-color" content="#EDEFEC">
   <link rel="canonical" href="https://rsarang14.github.io/">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%232338F5'/><text x='16' y='23' font-size='20' font-family='sans-serif' font-weight='800' text-anchor='middle' fill='white'>R</text></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230F3B30'/><text x='16' y='23' font-size='20' font-family='sans-serif' font-weight='800' text-anchor='middle' fill='white'>R</text></svg>">
   <meta property="og:type" content="website">
   <meta property="og:title" content="R Sarang — Robotics, medical robotics and VLSI">
   <meta property="og:description" content="Chip design, robot control and medical imaging projects by R Sarang.">
@@ -16,7 +16,7 @@
   <meta name="twitter:card" content="summary">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -34,93 +34,57 @@
     <div class="id" id="about">
       <div class="id-text">
         <h1 id="name"><span class="line">R Sarang</span></h1>
-        <p class="big">I design chips and build robots. I like the layer where hardware meets software: a custom RISC-V core, a motor controller on a microcontroller, a segmentation network for endoscopy.</p>
-        <p class="intro">I'm a dual-degree student (B.Tech in Electronics and Communication, M.Tech in VLSI Design) at IIITDM Kancheepuram, with a 9.01 CGPA, and I'm also studying data science at IIT Madras online. I'm looking for roles in robotics, medical robotics and VLSI.</p>
-        <p class="skills">Verilog and SystemVerilog, RISC-V, Vivado, Quartus, Cadence Genus and Modus, ROS 2, Gazebo, URDF, C++, Python, C, STM32, ESP32, Jetson, PyTorch, MATLAB.</p>
+        <p class="big">I design chips and build robots, and I like the layer where hardware meets software.</p>
+        <p class="intro">A custom RISC-V core, a motor controller on a microcontroller, a denoiser for ear ECG, a segmentation network for endoscopy. I'm looking for roles in robotics, medical robotics and VLSI.</p>
         <p class="cta"><a class="btn" href="R_Sarang_Resume_Robotics.pdf">Resume for robotics (PDF)</a> <a class="btn alt" href="R_Sarang_Resume_VLSI.pdf">Resume for VLSI (PDF)</a></p>
       </div>
       <figure class="portrait"><img src="photo.jpg" width="720" height="825" alt="Portrait of R Sarang in glasses, a navy blazer and a tie" decoding="async"></figure>
+      <dl class="spec">
+        <div><dt>Studying</dt><dd>B.Tech in Electronics and Communication and M.Tech in VLSI Design, IIITDM Kancheepuram</dd></div>
+        <div><dt>CGPA</dt><dd>9.01</dd></div>
+        <div><dt>Also</dt><dd>Data science, IIT Madras online</dd></div>
+        <div><dt>Tools</dt><dd>Verilog and SystemVerilog, Vivado, Cadence Genus and Modus, ROS 2, C++, Python, PyTorch, STM32, ESP32, Jetson</dd></div>
+      </dl>
     </div>
   </header>
 
   <main id="main">
     <section id="work" class="work" aria-labelledby="work-h">
       <h2 id="work-h">Selected work</h2>
-      <ul class="rows">
-        <li>
-          <a class="row" href="https://github.com/Noise-Margin-NM32/NM32_temp" rel="noopener noreferrer">
-            <span class="t">NM32 SoC</span>
-            <span class="d">A RISC-V chip for real-time noise suppression, built in the 1 TOPS national tape-out cohort (VSI and C-DAC, 22nm TSMC). A custom RV32IM core, 512-point FFT and IFFT accelerators, and a zero-copy ping-pong RAM that cuts planned DMA transfers by about 80%. Verified end to end with an 800M-cycle testbench. Team project.</span>
-            <span class="m">Verilog, RISC-V, AHB. View on GitHub</span>
-          </a>
-        </li>
-        <li>
-          <div class="row">
-            <span class="t">Kineshia Robotics, controls internship</span>
-            <span class="d">Prehensile walking and null-space controllers for Graspman, which raised workspace and grasp success by 20%. A prioritized IK solver (SVD and damped least squares) that is 40% faster, under 1 ms, for 1 kHz trajectories. Quintic trajectories and a Dynamixel velocity controller. ROS 2 kinematics for 2R, 3R and 6R arms, plus ArUco pick and place.</span>
-            <span class="m">ROS 2, C++, Python. May to Aug 2026. Private repository</span>
-          </div>
-        </li>
-        <li>
-          <div class="row">
-            <span class="t">Planar 3R manipulator servoing</span>
-            <span class="d">A real-time 3-DoF Cartesian tracker with singularity-robust IK, null-space secondary tasks and velocity-limit scaling for safe large-error moves. Includes a teaching mode and homing routine on Dynamixel hardware.</span>
-            <span class="m">IK, Dynamixel. 2026. Private repository</span>
-          </div>
-        </li>
-        <li>
-          <div class="row">
-            <span class="t">PTT joint controller</span>
-            <span class="d">ESP32 firmware that streams joint angles from magnetic encoders into ROS 2 and drives two motors from PWM commands. Motors stop if commands go quiet for 200 ms.</span>
-            <span class="m">micro-ROS, C++, ESP32. Local project</span>
-          </div>
-        </li>
-        <li>
-          <div class="row">
-            <span class="t">Ear-ECG denoising on an ESP32</span>
-            <span class="d">An unsupervised signal chain that cleans ECG recorded at the ear, where blinks, EEG, jaw EMG, motion and 50 Hz mains all overlap the signal. Stages: mains cancellation, baseline removal, wavelet shrinkage and beat-averaged denoising. Ported to C++ on an ESP32, it runs at about 0.45 ms per sample at 500 Hz with 2.28 s delay and 10.5 dB output SNR on a held-out test.</span>
-            <span class="m">DSP, Python, C++, ESP32. Local project</span>
-          </div>
-        </li>
-        <li>
-          <div class="row">
-            <span class="t">5-stage RISC-V CPU and SPI master</span>
-            <span class="d">The full RV32I instruction set (38 instructions) in Verilog, with a 5-stage pipeline, forwarding, load-use stalls and branch flushes. Plus a cycle-accurate SPI master for the nRF24L01 and RC522, built on an FPGA for eYRC.</span>
-            <span class="m">Verilog, FPGA. 2026 to 2027. Private repository</span>
-          </div>
-        </li>
-        <li>
-          <div class="row">
-            <span class="t">AES-128 round engine, design for test</span>
-            <span class="d">A byte-serial AES-128 round engine with a S-box ROM and key RAM, checked against a NIST-verified Python model (54 of 54 vectors match). Taken through memory BIST, scan insertion, Genus synthesis and Modus ATPG as a DFT capstone.</span>
-            <span class="m">Verilog, DFT, MBIST. 2026. Private repository</span>
-          </div>
-        </li>
-        <li>
-          <a class="row" href="https://github.com/rsarang14/EC5034_VLSI_TESTIMG_PRACTICE" rel="noopener noreferrer">
-            <span class="t">VLSI testing and testable design</span>
-            <span class="d">Lab work on logic equivalence checking, scan insertion and ATPG, with Cadence Genus, Modus and Xcelium, on designs from a counter system to a DTMF receiver.</span>
-            <span class="m">DFT, ATPG, Verilog. View on GitHub</span>
-          </a>
-        </li>
-        <li>
-          <a class="row" href="https://github.com/rsarang14/Endoscopic-Lesion-Detection" rel="noopener noreferrer">
-            <span class="t">Endoscopic polyp detection</span>
-            <span class="d">A U-Net built from scratch in PyTorch, benchmarked against YOLOv8-Seg on HyperKvasir. The U-Net reached 0.888 Dice and 90.0% recall, which matters most when a missed polyp is the costly error.</span>
-            <span class="m">PyTorch, medical imaging. View on GitHub</span>
-          </a>
-        </li>
-      </ul>
+      <div class="grp">
+        <h3>Chips<span>Digital design and test</span></h3>
+        <ul class="rows">
+        <li><a class="row" href="https://github.com/Noise-Margin-NM32/NM32_temp" rel="noopener noreferrer"><span class="t">NM32 SoC</span><span class="d">A RISC-V chip for real-time noise suppression, built in the 1 TOPS national tape-out cohort (VSI and C-DAC, 22nm TSMC). A custom RV32IM core, 512-point FFT and IFFT accelerators, and a zero-copy ping-pong RAM that cuts planned DMA transfers by about 80%. Verified end to end with an 800M-cycle testbench. Team project.</span><span class="m"><span>Verilog, RISC-V, AHB</span><span class="st">GitHub</span></span></a></li>
+        <li><div class="row"><span class="t">5-stage RISC-V CPU and SPI master</span><span class="d">The full RV32I instruction set (38 instructions) in Verilog, with a 5-stage pipeline, forwarding, load-use stalls and branch flushes. Plus a cycle-accurate SPI master for the nRF24L01 and RC522, built on an FPGA for eYRC.</span><span class="m"><span>Verilog, FPGA</span><span class="st">Private repository, 2026 to 2027</span></span></div></li>
+        <li><div class="row"><span class="t">AES-128 round engine and GCM nonce-reuse study</span><span class="d">A byte-serial AES-128 round engine with an S-box ROM and key RAM, checked against a NIST-verified Python model (54 of 54 vectors match). Built for the OpenTitan capstone track on AES-GCM nonce reuse, then taken through memory BIST, scan insertion, Genus synthesis and Modus ATPG. Team of two.</span><span class="m"><span>Verilog, DFT, MBIST</span><span class="st">Private repository, 2026</span></span></div></li>
+        <li><a class="row" href="https://github.com/rsarang14/EC5034_VLSI_TESTIMG_PRACTICE" rel="noopener noreferrer"><span class="t">VLSI testing and testable design</span><span class="d">Lab work on logic equivalence checking, scan insertion and ATPG, with Cadence Genus, Modus and Xcelium, on designs from a counter system to a DTMF receiver.</span><span class="m"><span>DFT, ATPG, Verilog</span><span class="st">GitHub</span></span></a></li>
+        </ul>
+      </div>
+      <div class="grp">
+        <h3>Robots<span>Control and embedded</span></h3>
+        <ul class="rows">
+        <li><div class="row"><span class="t">Kineshia Robotics, controls internship</span><span class="d">Prehensile walking and null-space controllers for Graspman, which raised workspace and grasp success by 20%. A prioritized IK solver (SVD and damped least squares) that is 40% faster, under 1 ms, for 1 kHz trajectories. Quintic trajectories and a Dynamixel velocity controller. ROS 2 kinematics for 2R, 3R and 6R arms, plus ArUco pick and place.</span><span class="m"><span>ROS 2, C++, Python</span><span class="st">Private repository, May to Aug 2026</span></span></div></li>
+        <li><div class="row"><span class="t">Planar 3R manipulator servoing</span><span class="d">A real-time 3-DoF Cartesian tracker with singularity-robust IK, null-space secondary tasks and velocity-limit scaling for safe large-error moves. Includes a teaching mode and homing routine on Dynamixel hardware.</span><span class="m"><span>IK, Dynamixel</span><span class="st">Private repository, 2026</span></span></div></li>
+        <li><div class="row"><span class="t">PTT joint controller</span><span class="d">ESP32 firmware that streams joint angles from magnetic encoders into ROS 2 and drives two motors from PWM commands. Motors stop if commands go quiet for 200 ms.</span><span class="m"><span>micro-ROS, C++, ESP32</span><span class="st">Local project</span></span></div></li>
+        </ul>
+      </div>
+      <div class="grp">
+        <h3>Signals and imaging<span>Biomedical</span></h3>
+        <ul class="rows">
+        <li><div class="row"><span class="t">Ear-ECG denoising on an ESP32</span><span class="d">An unsupervised signal chain that cleans ECG recorded at the ear, where blinks, EEG, jaw EMG, motion and 50 Hz mains all overlap the signal. Stages: mains cancellation, baseline removal, wavelet shrinkage and beat-averaged denoising. Ported to C++ on an ESP32, it runs at about 0.45 ms per sample at 500 Hz with 2.28 s delay and 10.5 dB output SNR on a held-out test.</span><span class="m"><span>DSP, Python, C++, ESP32</span><span class="st">Local project</span></span></div></li>
+        <li><a class="row" href="https://github.com/rsarang14/Endoscopic-Lesion-Detection" rel="noopener noreferrer"><span class="t">Endoscopic polyp detection</span><span class="d">A U-Net built from scratch in PyTorch, benchmarked against YOLOv8-Seg on HyperKvasir. The U-Net reached 0.888 Dice and 90.0% recall, which matters most when a missed polyp is the costly error.</span><span class="m"><span>PyTorch, medical imaging</span><span class="st">GitHub</span></span></a></li>
+        </ul>
+      </div>
     </section>
 
     <section id="recognition" class="recog" aria-labelledby="rec-h">
       <h2 id="rec-h">Recognition and leadership</h2>
       <ul class="rows">
-        <li><div class="row"><span class="t">AtomQuest</span><span class="d">First place in a hardware competition.</span><span class="m">2025</span></div></li>
-        <li><div class="row"><span class="t">Caterpillar Autonomy Challenge</span><span class="d">Judges Innovation Award, IIT Madras.</span><span class="m">2026</span></div></li>
-        <li><div class="row"><span class="t">Highest CGPA award</span><span class="d">Ranked first in VLSI at IIITDM Kancheepuram.</span><span class="m">2023-24 and 2024-25</span></div></li>
-        <li><div class="row"><span class="t">MaRS Mars Rover Students</span><span class="d">Student technical manager and co-lead. Led hardware integration for a team of 40 students and presented the system architecture to NASA JPL scientists at IEEE WAMS 2025.</span><span class="m">2025-2026</span></div></li>
-        <li><div class="row"><span class="t">ISWDP certification</span><span class="d">Advanced training in semiconductor process technology and device design.</span><span class="m">2026</span></div></li>
+        <li><div class="row"><span class="t">AtomQuest</span><span class="d">First place in a hardware competition.</span><span class="m"><span>2025</span></span></div></li>
+        <li><div class="row"><span class="t">Caterpillar Autonomy Challenge</span><span class="d">Judges Innovation Award, IIT Madras.</span><span class="m"><span>2026</span></span></div></li>
+        <li><div class="row"><span class="t">Highest CGPA award</span><span class="d">Ranked first in VLSI at IIITDM Kancheepuram.</span><span class="m"><span>2023-24 and 2024-25</span></span></div></li>
+        <li><div class="row"><span class="t">MaRS Mars Rover Students</span><span class="d">Student technical manager and co-lead. Led hardware integration for a team of 40 students and presented the system architecture to NASA JPL scientists at IEEE WAMS 2025.</span><span class="m"><span>2025-2026</span></span></div></li>
+        <li><div class="row"><span class="t">ISWDP certification</span><span class="d">Advanced training in semiconductor process technology and device design.</span><span class="m"><span>2026</span></span></div></li>
       </ul>
     </section>
 

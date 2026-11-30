@@ -4,7 +4,7 @@ const motion = matchMedia("(prefers-reduced-motion: no-preference)");
 const fine = matchMedia("(pointer: fine)");
 
 // Pointer position (0..1) drives font width and weight, eased toward the target.
-let tx = 1, ty = 1, cx = 1, cy = 1, raf = 0;
+let tx = 1, ty = 0.5, cx = 1, cy = 0.5, raf = 0;
 
 function frame(t) {
   if (!fine.matches) { // touch devices: slow idle drift
@@ -14,7 +14,7 @@ function frame(t) {
   cx += (tx - cx) * 0.12;
   cy += (ty - cy) * 0.12;
   line.style.fontVariationSettings =
-    `"wdth" ${(75 + cx * 25).toFixed(1)}, "wght" ${(300 + cy * 500).toFixed(0)}, "opsz" 96`;
+    `"wdth" ${(80 + cx * 20).toFixed(1)}, "wght" ${(400 + cy * 300).toFixed(0)}`;
   const settled = fine.matches && Math.abs(tx - cx) < 0.002 && Math.abs(ty - cy) < 0.002;
   raf = settled ? 0 : requestAnimationFrame(frame);
 }
