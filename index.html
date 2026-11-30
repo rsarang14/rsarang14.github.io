@@ -6,40 +6,51 @@
   <title>R Sarang — Robotics, medical robotics and VLSI</title>
   <meta name="description" content="R Sarang works on robotics, medical robotics and VLSI design and testing.">
   <meta name="theme-color" content="#2338F5">
+  <link rel="canonical" href="https://rsarang14.github.io/">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%232338F5'/><text x='16' y='23' font-size='20' font-family='sans-serif' font-weight='800' text-anchor='middle' fill='white'>R</text></svg>">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="R Sarang — Robotics, medical robotics and VLSI">
+  <meta property="og:description" content="Chip design, robot control and medical imaging projects by R Sarang.">
+  <meta property="og:url" content="https://rsarang14.github.io/">
+  <meta property="og:image" content="https://rsarang14.github.io/photo.jpg">
+  <meta name="twitter:card" content="summary">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip" href="#work">Skip to work</a>
+  <a class="skip" href="#main">Skip to main content</a>
 
   <header class="hero" id="top">
     <nav class="bar" aria-label="Main">
       <a href="#top" class="mark">R Sarang</a>
       <div>
         <a href="#work">Work</a>
-        <a href="#about">About</a>
+        <a href="#recognition">Recognition</a>
         <a href="#contact">Contact</a>
       </div>
     </nav>
-
-    <h1 id="name" aria-label="R Sarang">
-      <span class="line" aria-hidden="true">R</span>
-      <span class="line" aria-hidden="true">Sarang</span>
-    </h1>
-
-    <p class="intro">I design chips and build robots. I study at IIITDM Kancheepuram and I'm looking for roles in robotics, medical robotics and VLSI.</p>
+    <div class="id" id="about">
+      <div class="id-text">
+        <h1 id="name"><span class="line">R Sarang</span></h1>
+        <p class="big">I design chips and build robots. I like the layer where hardware meets software: a custom RISC-V core, a motor controller on a microcontroller, a segmentation network for endoscopy.</p>
+        <p class="intro">I'm a dual-degree student (B.Tech in Electronics and Communication, M.Tech in VLSI Design) at IIITDM Kancheepuram, with a 9.01 CGPA, and I'm also studying data science at IIT Madras online. I'm looking for roles in robotics, medical robotics and VLSI.</p>
+        <p class="skills">Verilog and SystemVerilog, RISC-V, Vivado, Quartus, Cadence Genus and Modus, ROS 2, Gazebo, URDF, C++, Python, C, STM32, ESP32, Jetson, PyTorch, MATLAB.</p>
+        <p class="cta"><a class="btn" href="R_Sarang_Resume_Robotics.pdf">Resume for robotics (PDF)</a> <a class="btn alt" href="R_Sarang_Resume_VLSI.pdf">Resume for VLSI (PDF)</a></p>
+      </div>
+      <figure class="portrait"><img src="photo.jpg" width="720" height="825" alt="Portrait of R Sarang in glasses, a navy blazer and a tie" decoding="async"></figure>
+    </div>
   </header>
 
-  <main>
+  <main id="main">
     <section id="work" class="work" aria-labelledby="work-h">
       <h2 id="work-h">Selected work</h2>
       <ul class="rows">
         <li>
-          <a class="row" href="https://github.com/Noise-Margin-NM32/NM32_temp" rel="noopener">
+          <a class="row" href="https://github.com/Noise-Margin-NM32/NM32_temp" rel="noopener noreferrer">
             <span class="t">NM32 SoC</span>
-            <span class="d">A RISC-V chip for real-time noise suppression, built in the 1 TOPS national tape-out cohort (VSI and C-DAC, 22nm TSMC). A custom RV32IM core, FFT and IFFT accelerators, and a zero-copy ping-pong RAM that cuts planned DMA transfers by about 80%. Verified end to end with an 800M-cycle testbench. Team project.</span>
+            <span class="d">A RISC-V chip for real-time noise suppression, built in the 1 TOPS national tape-out cohort (VSI and C-DAC, 22nm TSMC). A custom RV32IM core, 512-point FFT and IFFT accelerators, and a zero-copy ping-pong RAM that cuts planned DMA transfers by about 80%. Verified end to end with an 800M-cycle testbench. Team project.</span>
             <span class="m">Verilog, RISC-V, AHB. View on GitHub</span>
           </a>
         </li>
@@ -72,34 +83,20 @@
           </div>
         </li>
         <li>
-          <a class="row" href="https://github.com/rsarang14/EC5034_VLSI_TESTIMG_PRACTICE" rel="noopener">
+          <a class="row" href="https://github.com/rsarang14/EC5034_VLSI_TESTIMG_PRACTICE" rel="noopener noreferrer">
             <span class="t">VLSI testing and testable design</span>
             <span class="d">Lab work on logic equivalence checking, scan insertion and ATPG, with Cadence Genus, Modus and Xcelium, on designs from a counter system to a DTMF receiver.</span>
             <span class="m">DFT, ATPG, Verilog. View on GitHub</span>
           </a>
         </li>
         <li>
-          <a class="row" href="https://github.com/rsarang14/Endoscopic-Lesion-Detection" rel="noopener">
+          <a class="row" href="https://github.com/rsarang14/Endoscopic-Lesion-Detection" rel="noopener noreferrer">
             <span class="t">Endoscopic polyp detection</span>
             <span class="d">A U-Net built from scratch in PyTorch, benchmarked against YOLOv8-Seg on HyperKvasir. The U-Net reached 0.888 Dice and 90.0% recall, which matters most when a missed polyp is the costly error.</span>
             <span class="m">PyTorch, medical imaging. View on GitHub</span>
           </a>
         </li>
       </ul>
-    </section>
-
-    <section id="about" class="about" aria-labelledby="about-h">
-      <h2 id="about-h">About</h2>
-      <div class="cols">
-        <div>
-        <p class="big">I like the layer where hardware meets software: a custom RISC-V core, a motor controller on a microcontroller, a segmentation network for endoscopy.</p>
-        <figure class="portrait"><img src="photo.jpg" width="720" height="825" alt="Portrait of R Sarang in glasses, a navy blazer and a tie" loading="lazy"></figure>
-        </div>
-        <div>
-          <p>I'm a dual-degree student (B.Tech in Electronics and Communication, M.Tech in VLSI Design) at IIITDM Kancheepuram, with a 9.01 CGPA, and I'm also studying data science at IIT Madras online. My projects run from chip design and design for test to robot kinematics and medical image analysis. I want to work where those meet, in robotics, medical robotics and VLSI.</p>
-          <p class="skills">Verilog and SystemVerilog, RISC-V, Vivado, Quartus, Cadence Genus and Modus, ROS 2, Gazebo, URDF, C++, Python, C, STM32, ESP32, Jetson, PyTorch, MATLAB.</p>
-        </div>
-      </div>
     </section>
 
     <section id="recognition" class="recog" aria-labelledby="rec-h">
@@ -117,7 +114,7 @@
       <h2 id="contact-h">Let's work together</h2>
       <a class="mail" href="mailto:sarangraghavan14@gmail.com">sarangraghavan14@gmail.com</a>
       <p class="phone"><a href="tel:+919498088240">+91 94980 88240</a></p>
-      <p class="links"><a href="https://github.com/rsarang14" rel="noopener">GitHub</a> <a href="https://www.linkedin.com/in/r-sarang/" rel="noopener">LinkedIn</a> <a href="R_Sarang_Resume_Robotics.pdf">Resume for robotics</a> <a href="R_Sarang_Resume_VLSI.pdf">Resume for VLSI</a></p>
+      <p class="links"><a href="https://github.com/rsarang14" rel="noopener noreferrer">GitHub</a> <a href="https://www.linkedin.com/in/r-sarang/" rel="noopener noreferrer">LinkedIn</a> <a href="R_Sarang_Resume_Robotics.pdf">Resume for robotics (PDF)</a> <a href="R_Sarang_Resume_VLSI.pdf">Resume for VLSI (PDF)</a></p>
     </section>
   </main>
 

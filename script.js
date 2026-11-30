@@ -1,38 +1,34 @@
-const lines = [...document.querySelectorAll("#name .line")];
-const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-const fine = matchMedia("(pointer: fine)").matches;
+const line = document.querySelector("#name .line");
+const hero = document.getElementById("top");
+const motion = matchMedia("(prefers-reduced-motion: no-preference)");
+const fine = matchMedia("(pointer: fine)");
 
-// Pointer position (0..1) drives font width and weight; each line lags slightly.
-let tx = 1, ty = 1;
-const cur = lines.map(() => ({ x: 1, y: 1 }));
+// Pointer position (0..1) drives font width and weight, eased toward the target.
+let tx = 1, ty = 1, cx = 1, cy = 1, raf = 0;
 
-function apply() {
-  lines.forEach((el, i) => {
-    const c = cur[i];
-    const k = 0.12 - i * 0.035;
-    c.x += (tx - c.x) * k;
-    c.y += (ty - c.y) * k;
-    const wdth = 75 + c.x * 25;
-    const wght = 300 + c.y * 500;
-    el.style.fontVariationSettings = `"wdth" ${wdth.toFixed(1)}, "wght" ${wght.toFixed(0)}, "opsz" 96`;
-  });
-}
-
-if (!reduce) {
-  if (fine) {
-    addEventListener("pointermove", e => {
-      tx = e.clientX / innerWidth;
-      ty = 1 - e.clientY / innerHeight;
-    });
+function frame(t) {
+  if (!fine.matches) { // touch devices: slow idle drift
+    tx = 0.5 + 0.5 * Math.sin(t / 2200);
+    ty = 0.5 + 0.5 * Math.sin(t / 3100 + 1);
   }
-  (function loop(t) {
-    if (!fine) { // touch devices: slow idle drift instead
-      tx = 0.5 + 0.5 * Math.sin(t / 2200);
-      ty = 0.5 + 0.5 * Math.sin(t / 3100 + 1);
-    }
-    apply();
-    requestAnimationFrame(loop);
-  })(0);
+  cx += (tx - cx) * 0.12;
+  cy += (ty - cy) * 0.12;
+  line.style.fontVariationSettings =
+    `"wdth" ${(75 + cx * 25).toFixed(1)}, "wght" ${(300 + cy * 500).toFixed(0)}, "opsz" 96`;
+  const settled = fine.matches && Math.abs(tx - cx) < 0.002 && Math.abs(ty - cy) < 0.002;
+  raf = settled ? 0 : requestAnimationFrame(frame);
 }
+const start = () => { if (!raf && motion.matches) raf = requestAnimationFrame(frame); };
+const stop = () => { cancelAnimationFrame(raf); raf = 0; };
+
+addEventListener("pointermove", e => {
+  if (!fine.matches) return;
+  tx = e.clientX / innerWidth;
+  ty = 1 - e.clientY / innerHeight;
+  start();
+});
+
+// Only animate while the hero is on screen.
+new IntersectionObserver(([e]) => (e.isIntersecting ? start() : stop())).observe(hero);
 
 document.getElementById("year").textContent = new Date().getFullYear();
