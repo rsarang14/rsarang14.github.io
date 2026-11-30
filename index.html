@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Your Name — Developer and designer</title>
-  <meta name="description" content="Your Name builds clear, fast, well-made websites and apps.">
+  <title>R Sarang — Robotics, medical robotics and VLSI</title>
+  <meta name="description" content="R Sarang works on robotics, medical robotics and VLSI design and testing.">
   <meta name="theme-color" content="#2338F5">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,7 +16,7 @@
 
   <header class="hero" id="top">
     <nav class="bar" aria-label="Main">
-      <a href="#top" class="mark">Your Name</a>
+      <a href="#top" class="mark">R Sarang</a>
       <div>
         <a href="#work">Work</a>
         <a href="#about">About</a>
@@ -24,12 +24,12 @@
       </div>
     </nav>
 
-    <h1 id="name" aria-label="Your Name">
-      <span class="line" aria-hidden="true">Your</span>
-      <span class="line" aria-hidden="true">Name</span>
+    <h1 id="name" aria-label="R Sarang">
+      <span class="line" aria-hidden="true">R</span>
+      <span class="line" aria-hidden="true">Sarang</span>
     </h1>
 
-    <p class="intro">I design and build websites and apps that are fast, clear and a little bit delightful. Currently open to new projects.</p>
+    <p class="intro">I design chips and build robots. I study at IIITDM Kancheepuram and I'm looking for roles in robotics, medical robotics and VLSI.</p>
   </header>
 
   <main>
@@ -37,31 +37,38 @@
       <h2 id="work-h">Selected work</h2>
       <ul class="rows">
         <li>
-          <a class="row" href="#">
-            <span class="t">Project One</span>
-            <span class="d">A short line on the problem you solved and the result.</span>
-            <span class="m">Web app · 2025</span>
+          <a class="row" href="https://github.com/Noise-Margin-NM32/NM32_temp" rel="noopener">
+            <span class="t">NM32 SoC</span>
+            <span class="d">A RISC-V chip for real-time noise suppression. A custom 3-stage RV32IM core, FFT and IFFT accelerators, DMA and I2S, running the full audio pipeline in Vivado simulation. Team project.</span>
+            <span class="m">Verilog, RISC-V, AHB. View on GitHub</span>
           </a>
         </li>
         <li>
-          <a class="row" href="#">
-            <span class="t">Project Two</span>
-            <span class="d">A short line on the problem you solved and the result.</span>
-            <span class="m">Brand site · 2025</span>
+          <div class="row">
+            <span class="t">Kineshia Robotics</span>
+            <span class="d">The ROS 2 software for 2R, 3R and 6R arms and Graspman, a walking and manipulating robot. Inverse kinematics, Dynamixel drivers, simulation, and vision-guided pick and place with ArUco markers.</span>
+            <span class="m">ROS 2, Python, kinematics. Private repository</span>
+          </div>
+        </li>
+        <li>
+          <div class="row">
+            <span class="t">PTT joint controller</span>
+            <span class="d">ESP32 firmware that streams joint angles from magnetic encoders into ROS 2 and drives two motors from PWM commands. Motors stop if commands go quiet for 200 ms.</span>
+            <span class="m">micro-ROS, C++, ESP32. Local project</span>
+          </div>
+        </li>
+        <li>
+          <a class="row" href="https://github.com/rsarang14/EC5034_VLSI_TESTIMG_PRACTICE" rel="noopener">
+            <span class="t">VLSI testing and testable design</span>
+            <span class="d">Lab work on logic equivalence checking, scan insertion and ATPG, with Cadence Genus, Modus and Xcelium, on designs from a counter system to a DTMF receiver.</span>
+            <span class="m">DFT, ATPG, Verilog. View on GitHub</span>
           </a>
         </li>
         <li>
-          <a class="row" href="#">
-            <span class="t">Project Three</span>
-            <span class="d">A short line on the problem you solved and the result.</span>
-            <span class="m">Mobile app · 2024</span>
-          </a>
-        </li>
-        <li>
-          <a class="row" href="#">
-            <span class="t">Project Four</span>
-            <span class="d">A short line on the problem you solved and the result.</span>
-            <span class="m">Open source · 2024</span>
+          <a class="row" href="https://github.com/rsarang14/Endoscopic-Lesion-Detection" rel="noopener">
+            <span class="t">Endoscopic polyp detection</span>
+            <span class="d">A U-Net built from scratch in PyTorch, benchmarked against YOLOv8-Seg on HyperKvasir. The U-Net reached 0.888 Dice and 90.0% recall, which matters most when a missed polyp is the costly error.</span>
+            <span class="m">PyTorch, medical imaging. View on GitHub</span>
           </a>
         </li>
       </ul>
@@ -70,10 +77,10 @@
     <section id="about" class="about" aria-labelledby="about-h">
       <h2 id="about-h">About</h2>
       <div class="cols">
-        <p class="big">I care about the details people feel but rarely notice: how fast a page loads, how a button responds, how a sentence reads.</p>
+        <p class="big">I like the layer where hardware meets software: a custom RISC-V core, a motor controller on a microcontroller, a segmentation network for endoscopy.</p>
         <div>
-          <p>Write two or three sentences here about your background, the kind of work you enjoy, and what you're looking for next.</p>
-          <p class="skills">Skills: HTML and CSS, JavaScript, React, Node, Figma, accessibility, performance.</p>
+          <p>I'm a student at IIITDM Kancheepuram. My projects run from chip design and design for test to robot kinematics and medical image analysis. I want to work where those meet, in robotics, medical robotics and VLSI.</p>
+          <p class="skills">Verilog, RISC-V, Vivado, Cadence Genus and Modus, ROS 2, micro-ROS, C and C++, Python, PyTorch, MATLAB.</p>
         </div>
       </div>
     </section>
@@ -85,7 +92,7 @@
     </section>
   </main>
 
-  <footer>© <span id="year"></span> Your Name</footer>
+  <footer>© <span id="year"></span> R Sarang</footer>
   <script src="script.js"></script>
 </body>
 </html>

@@ -46,13 +46,13 @@ h2 { margin: 0 0 clamp(28px, 4vw, 48px); font-size: 1rem; font-weight: 600; lett
 .rows { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--ink); }
 .rows li { border-bottom: 2px solid var(--ink); }
 .row {
-  display: grid; grid-template-columns: 1.3fr 1.2fr auto; gap: 8px 32px; align-items: baseline;
+  display: grid; grid-template-columns: 1.1fr 1.4fr .6fr; gap: 8px 32px; align-items: baseline;
   padding: 28px 12px; text-decoration: none; transition: background .2s, padding .2s;
 }
 .row .t { font-size: clamp(1.8rem, 5vw, 3.6rem); font-weight: 700; line-height: 1.05; letter-spacing: -0.02em; }
-.row .d { max-width: 38ch; }
-.row .m { font-size: .95rem; opacity: .7; white-space: nowrap; }
-.row:hover, .row:focus-visible { background: var(--coral); padding-left: 28px; }
+.row .d { max-width: 46ch; }
+.row .m { font-size: .95rem; opacity: .75; max-width: 16ch; }
+a.row:hover, a.row:focus-visible { background: var(--coral); padding-left: 28px; }
 
 /* About */
 .cols { display: grid; grid-template-columns: 1.4fr 1fr; gap: clamp(28px, 6vw, 96px); }
@@ -77,7 +77,7 @@ footer { background: var(--ink); color: var(--paper); opacity: .95; padding: 0 v
 
 @media (max-width: 760px) {
   .row { grid-template-columns: 1fr; padding: 22px 4px; }
-  .row:hover, .row:focus-visible { padding-left: 14px; }
+  a.row:hover, a.row:focus-visible { padding-left: 14px; }
   .cols { grid-template-columns: 1fr; }
   .bar a { margin-left: 16px; }
 }
