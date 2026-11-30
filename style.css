@@ -111,3 +111,5 @@ footer { background: var(--mask); color: rgba(237,239,236,.75); padding: 0 var(-
 
 .spec dd .logo-iiitdm { display: block; height: 56px; width: auto; margin: -6px 0 6px -4px; mix-blend-mode: multiply; }
 .row .m .logo-k { width: 72px; height: 72px; margin-bottom: 8px; mix-blend-mode: multiply; filter: grayscale(1) contrast(2.2) brightness(.7); }
+
+.row .m img[src$="mars.png"] { width: 64px; height: auto; filter: none; mix-blend-mode: normal; }
