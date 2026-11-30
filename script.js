@@ -14,7 +14,7 @@ function frame(t) {
   cx += (tx - cx) * 0.12;
   cy += (ty - cy) * 0.12;
   line.style.fontVariationSettings =
-    `"wdth" ${(80 + cx * 20).toFixed(1)}, "wght" ${(400 + cy * 300).toFixed(0)}`;
+    `"opsz" 144, "SOFT" ${(cx * 100).toFixed(0)}, "WONK" 1, "wght" ${(400 + cy * 400).toFixed(0)}`;
   const settled = fine.matches && Math.abs(tx - cx) < 0.002 && Math.abs(ty - cy) < 0.002;
   raf = settled ? 0 : requestAnimationFrame(frame);
 }
