@@ -99,8 +99,11 @@ footer { background: var(--mask); color: rgba(237,239,236,.75); padding: 0 var(-
 @media (max-width: 760px) {
   .id { grid-template-columns: 1fr; grid-template-areas: "photo" "text" "spec"; padding-top: 24px; }
   .portrait img { aspect-ratio: 4 / 3; max-height: 40svh; }
-  .spec div { grid-template-columns: 5.5rem 1fr; }
-  .bar a { margin-left: 8px; }
+  .spec div { grid-template-columns: 1fr; gap: 2px; }
+  .bar { flex-direction: column; align-items: flex-start; padding: 6px 0 0; }
+  .bar .mark { white-space: nowrap; padding: 10px 0 2px; }
+  .bar div { display: flex; flex-wrap: wrap; gap: 0 14px; font-size: .9rem; }
+  .bar div a { margin-left: 0; padding: 6px 0 8px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
