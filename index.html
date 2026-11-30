@@ -77,9 +77,23 @@
         </li>
         <li>
           <div class="row">
+            <span class="t">Ear-ECG denoising on an ESP32</span>
+            <span class="d">An unsupervised signal chain that cleans ECG recorded at the ear, where blinks, EEG, jaw EMG, motion and 50 Hz mains all overlap the signal. Stages: mains cancellation, baseline removal, wavelet shrinkage and beat-averaged denoising. Ported to C++ on an ESP32, it runs at about 0.45 ms per sample at 500 Hz with 2.28 s delay and 10.5 dB output SNR on a held-out test.</span>
+            <span class="m">DSP, Python, C++, ESP32. Local project</span>
+          </div>
+        </li>
+        <li>
+          <div class="row">
             <span class="t">5-stage RISC-V CPU and SPI master</span>
             <span class="d">The full RV32I instruction set (38 instructions) in Verilog, with a 5-stage pipeline, forwarding, load-use stalls and branch flushes. Plus a cycle-accurate SPI master for the nRF24L01 and RC522, built on an FPGA for eYRC.</span>
             <span class="m">Verilog, FPGA. 2026 to 2027. Private repository</span>
+          </div>
+        </li>
+        <li>
+          <div class="row">
+            <span class="t">AES-128 round engine, design for test</span>
+            <span class="d">A byte-serial AES-128 round engine with a S-box ROM and key RAM, checked against a NIST-verified Python model (54 of 54 vectors match). Taken through memory BIST, scan insertion, Genus synthesis and Modus ATPG as a DFT capstone.</span>
+            <span class="m">Verilog, DFT, MBIST. 2026. Private repository</span>
           </div>
         </li>
         <li>
